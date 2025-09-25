@@ -1,0 +1,137 @@
+[
+  {
+    "id": 1,
+    "title": "Password reset for account login",
+    "description": "Customer unable to log in; needs to reset their password but isn't receiving the reset email.",
+    "customer": "John Doe",
+    "priority": "HIGH PRIORITY",
+    "status": "In-Progress",
+    "createdAt": "1/15/2024"
+  },
+  {
+    "id": 2,
+    "title": "Issue with mobile app crashing on startup",
+    "description": "App crashes immediately after launch on iOS 17.5. User has reinstalled and restarted their device.",
+    "customer": "Jane Smith",
+    "priority": "HIGH PRIORITY",
+    "status": "Open",
+    "createdAt": "1/15/2024"
+  },
+  {
+    "id": 3,
+    "title": "Request for new feature: Dark Mode",
+    "description": "User requests a dark mode option for the web application to reduce eye strain.",
+    "customer": "Peter Jones",
+    "priority": "LOW PRIORITY",
+    "status": "Open",
+    "createdAt": "1/15/2024"
+  },
+  {
+    "id": 4,
+    "title": "Account verification failed",
+    "description": "Customer provided valid documents but their account verification has been pending for over 48 hours.",
+    "customer": "Mary Lee",
+    "priority": "MEDIUM PRIORITY",
+    "status": "Open",
+    "createdAt": "1/15/2024"
+  },
+  {
+    "id": 5,
+    "title": "Payment gateway error during checkout",
+    "description": "Error '402: Payment required' occurs when user attempts to complete a purchase using a valid credit card.",
+    "customer": "David Chen",
+    "priority": "HIGH PRIORITY",
+    "status": "Open",
+    "createdAt": "1/15/2024"
+  },
+  {
+    "id": 6,
+    "title": "Inaccurate billing for a monthly subscription",
+    "description": "User was billed twice for the same month's subscription fee.",
+    "customer": "Sarah Miller",
+    "priority": "HIGH PRIORITY",
+    "status": "Open",
+    "createdAt": "1/15/2024"
+  },
+  {
+    "id": 7,
+    "title": "General inquiry about product features",
+    "description": "Customer wants to know if there are any upcoming features planned for the next quarter.",
+    "customer": "Michael Davis",
+    "priority": "LOW PRIORITY",
+    "status": "In-Progress",
+    "createdAt": "1/15/2024"
+  },
+  {
+    "id": 8,
+    "title": "Unable to upload files to cloud storage",
+    "description": "File upload process gets stuck at 99% for all file types and sizes. Customer has a stable internet connection.",
+    "customer": "Emily White",
+    "priority": "MEDIUM PRIORITY",
+    "status": "Open",
+    "createdAt": "1/15/2024"
+  },
+  {
+    "id": 9,
+    "title": "Broken link on 'Contact Us' page",
+    "description": "The 'Send Message' button on the contact form leads to a 404 error page.",
+    "customer": "James Wilson",
+    "priority": "HIGH PRIORITY",
+    "status": "In-Progress",
+    "createdAt": "1/15/2024"
+  },
+  {
+    "id": 10,
+    "title": "Account locked due to multiple failed login attempts",
+    "description": "Customer's account has been locked and they need assistance to unlock it.",
+    "customer": "Patricia Moore",
+    "priority": "HIGH PRIORITY",
+    "status": "Open",
+    "createdAt": "1/15/2024"
+  },
+  {
+    "id": 11,
+    "title": "Request to cancel subscription",
+    "description": "User wishes to cancel their subscription and requests a refund for the current billing cycle.",
+    "customer": "Daniel Brown",
+    "priority": "MEDIUM PRIORITY",
+    "status": "Open",
+    "createdAt": "1/15/2024"
+  },
+  {
+    "id": 12,
+    "title": "Compatibility issue with browser",
+    "description": "Application features are not rendering correctly on Safari browser version 17. The user sees graphical glitches.",
+    "customer": "Jessica Taylor",
+    "priority": "HIGH PRIORITY",
+    "status": "In-Progress",
+    "createdAt": "1/15/2024"
+  },
+  {
+    "id": 13,
+    "title": "Error adding items to shopping cart",
+    "description": "When trying to add products to the cart, the user gets an error message stating 'Item out of stock' even though the product page shows it's available.",
+    "customer": "Christopher Evans",
+    "priority": "MEDIUM PRIORITY",
+    "status": "Open",
+    "createdAt": "1/15/2024"
+  },
+  {
+    "id": 14,
+    "title": "Slow performance on dashboard",
+    "description": "The dashboard is loading very slowly, taking more than 15 seconds to display data. User has tried clearing cache and cookies.",
+    "customer": "Olivia Martinez",
+    "priority": "HIGH PRIORITY",
+    "status": "In-Progress",
+    "createdAt": "1/15/2024"
+  },
+  {
+    "id": 15,
+    "title": "Feature request for CSV export",
+    "description": "Customer wants the ability to export their data reports into a CSV format.",
+    "customer": "Andrew Rodriguez",
+    "priority": "LOW PRIORITY",
+    "status": "Open",
+    "createdAt": "1/15/2024"
+  }
+]

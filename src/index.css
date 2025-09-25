@@ -1,1 +1,12 @@
 @import "tailwindcss";
+
+.bg-image{
+    background-image: url('/src/assets/vector1.png');
+
+}
+
+
+.bg-gre{
+    @apply bg-linear-45 from-[#632EE3] to-[#9F62F2]
+
+}
