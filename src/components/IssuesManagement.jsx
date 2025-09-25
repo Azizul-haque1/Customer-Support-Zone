@@ -2,9 +2,17 @@ import React, { use } from 'react';
 import Container from './Container';
 import CustomerTicket from './CustomerTicket';
 
-const IssuesManagement = ({ ticketsPromise }) => {
+const IssuesManagement = ({ ticketsPromise, setProgress, inProgress }) => {
     const CustomerTickets = use(ticketsPromise)
-    console.log(CustomerTickets);
+
+    const handleCustomerTicket = (ticket) => {
+        ticket.status = 'In- Progress'
+        const newData = [...inProgress, ticket]
+        setProgress(newData)
+
+    }
+
+
     return (
 
         <Container>
@@ -14,7 +22,10 @@ const IssuesManagement = ({ ticketsPromise }) => {
                     <div className="grid grid-cols-2 gap-3">
                         {
                             CustomerTickets.map((ticket,) => <CustomerTicket
-                                ticket={ticket} key={ticket.id} ></CustomerTicket>)
+                                ticket={ticket}
+                                key={ticket.id}
+                                handleCustomerTicket={handleCustomerTicket}
+                            ></CustomerTicket>)
                         }
 
                     </div>
@@ -28,7 +39,6 @@ const IssuesManagement = ({ ticketsPromise }) => {
                             <h1 className='font-medium'>Payment Failed - Card Declined</h1>
                             <button className='mt-4 w-full bg-[#02A53B] text-white py-3 px-4 rounded-lg'>Complete</button>
                         </div>
-
 
                     </div>
 

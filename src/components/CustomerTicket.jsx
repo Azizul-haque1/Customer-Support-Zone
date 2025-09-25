@@ -1,23 +1,23 @@
 import React from 'react';
 
-const CustomerTicket = ({ ticket }) => {
-    console.log(ticket);
+const CustomerTicket = ({ ticket, handleCustomerTicket }) => {
+
+
     return (
         <>
 
-            <div className="bg-white shadow-sm p-4 rounded-md">
+            <div onClick={() => handleCustomerTicket(ticket)} className="bg-white shadow-sm p-4 rounded-md">
                 <div className="flex justify-between ">
-                    <h2 className='text-[18px] font-bold'>Login Issues - Can't Access Account</h2>
-                    <span className=' bg-green-300 rounded-full py-2 px-4 text-green-100'><i class="fa-solid fa-circle"></i>Open</span>
+                    <h2 className=' font-bold'>{ticket.title}</h2>
+                    <span className={` ${ticket.status == 'Open' ? 'bg-[#B9F8CF] text-[#0B5E06] ' : 'bg-[#F8F3B9] text-[#9C7700]'} rounded-full py-2 px-4 text-green-100'`}><i className={`fa-solid fa-circle  ${ticket.status == 'Open' ? 'text-[#02A53B]' : 'text-[#FEBB0C]'} `}></i>{ticket.status}</span>
                 </div>
-                <p className='mt-2 mb-4 text-[#627382]'>Customer cannot download their January invoice from the billing section. The download button is...</p>
+                <p className='mt-2 mb-4 text-[#627382]'>{ticket.description}</p>
                 <div className="flex justify-between text-[#627382]">
-                    <span className='my-4'>#<span>1003</span>
-                        <span className='ml-4 text-yellow-600
-                                    '>MEDIUM PRIORITY</span>
+                    <span className='my-4'>#<span>{ticket.id}</span>
+                        <span className={`ml-4 ${ticket.priority == 'HIGH PRIORITY' ? 'text-[#F83044]' : ticket.priority == 'MEDIUM PRIORITY' ? 'text-[#FEBB0C]' : 'text-[#02A53B]'}`}>{ticket.priority}</span>
                     </span>
-                    <span className='my-4'>Michael Brown<span><i class="fa-solid fa-calendar-days mx-2"></i></span>
-                        <span className=''>MEDIUM </span>
+                    <span className='my-4'>{ticket.customer}<span><i class="fa-solid fa-calendar-days mx-2"></i></span>
+                        <span className=''>{ticket.createdAt} </span>
                     </span>
                 </div>
 
