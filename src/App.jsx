@@ -16,17 +16,22 @@ const fetchTickets = async () => {
 const ticketsPromise = fetchTickets()
 function App() {
   const [inProgress, setProgress] = useState([])
+  const [resolve, setResolve] = useState([])
 
 
   return (
     < >
 
       < Navbar />
-      <HeroBanner inProgress={inProgress} />
+      <HeroBanner
+        resolve={resolve}
+        inProgress={inProgress} />
       <Suspense fallback={<h2 className=' text-2xl text-center'>Loading.....</h2>}>
         <IssuesManagement
-          setProgress={setProgress}
           inProgress={inProgress}
+          setProgress={setProgress}
+          resolve={resolve}
+          setResolve={setResolve}
           ticketsPromise={ticketsPromise} />
       </Suspense>
 

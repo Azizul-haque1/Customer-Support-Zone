@@ -3,7 +3,7 @@ import Container from './Container';
 import vectorImg from '../assets/vector1.png'
 
 
-const HeroBanner = ({ inProgress }) => {
+const HeroBanner = ({ inProgress, resolve }) => {
     return (
         <div className='my-20'>
             <Container>
@@ -19,7 +19,7 @@ const HeroBanner = ({ inProgress }) => {
                     <div className="w-full relative">
                         <div className={`flex flex-col  items-center justify-center py-10 w-full text-white bg-linear-310 from-[#54CF68] to-[#00827A] rounded-md gap-4`}>
                             <h2 className='text-2xl'>Resolved</h2>
-                            <p className='text-6xl'>0</p>
+                            <p className='text-6xl'>{resolve.length}</p>
                             <img className='h-full  left-0 absolute' src={vectorImg} alt="" />
                             <img className=' h-full absolute right-0 rotate-y-180' src={vectorImg} alt="" />
                         </div>

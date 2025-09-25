@@ -7,9 +7,9 @@ const CustomerTicket = ({ ticket, handleCustomerTicket }) => {
         <>
 
             <div onClick={() => handleCustomerTicket(ticket)} className="bg-white shadow-sm p-4 rounded-md">
-                <div className="flex justify-between ">
+                <div className="flex justify-between items-center ">
                     <h2 className=' font-bold'>{ticket.title}</h2>
-                    <span className={` ${ticket.status == 'Open' ? 'bg-[#B9F8CF] text-[#0B5E06] ' : 'bg-[#F8F3B9] text-[#9C7700]'} rounded-full py-2 px-4 text-green-100'`}><i className={`fa-solid fa-circle  ${ticket.status == 'Open' ? 'text-[#02A53B]' : 'text-[#FEBB0C]'} `}></i>{ticket.status}</span>
+                    <div className={` whitespace-nowrap text-sm ${ticket.status == 'Open' ? 'bg-[#B9F8CF] text-[#0B5E06] w-[88px]' : 'bg-[#F8F3B9] text-[#9C7700]'} rounded-full py-2 px-4 text-green-100'`}><i className={`fa-solid fa-circle  ${ticket.status == 'Open' ? 'text-[#02A53B]' : 'text-[#FEBB0C]'} `}></i>{ticket.status}</div>
                 </div>
                 <p className='mt-2 mb-4 text-[#627382]'>{ticket.description}</p>
                 <div className="flex justify-between text-[#627382]">
