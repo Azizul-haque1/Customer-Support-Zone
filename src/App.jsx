@@ -4,6 +4,9 @@ import './App.css'
 import HeroBanner from './components/HeroBanner'
 import IssuesManagement from './components/IssuesManagement'
 import Navbar from './components/Navbar'
+import { toast } from 'react-toastify'
+import Footer from './components/Footer'
+
 
 
 const fetchTickets = async () => {
@@ -17,6 +20,7 @@ const ticketsPromise = fetchTickets()
 function App() {
   const [inProgress, setProgress] = useState([])
   const [resolve, setResolve] = useState([])
+
 
 
   return (
@@ -35,7 +39,7 @@ function App() {
           ticketsPromise={ticketsPromise} />
       </Suspense>
 
-      {/* <Footer></Footer> */}
+      <Footer />
 
 
 
