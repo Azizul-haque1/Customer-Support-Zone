@@ -8,10 +8,10 @@ const Navbar = () => {
         <div className="bg-white shadow-md py-4">
 
             <Container>
-                <nav className='flex items-center justify-between'>
-                    <h2 className='text-2xl font-bold'>CS — Ticket System</h2>
+                <nav className='flex  items-center flex-col md:flex-row justify-between'>
+                    <h2 className='text-2xl font-bold mb-4 md:mb-0'>CS — Ticket System</h2>
                     <div className="">
-                        <ul className='flex gap-5  items-center'>
+                        <ul className='flex flex-col md:flex-row gap-5  items-center'>
                             {navItems.map((item, i) => {
                                 return (
                                     <li><a href='#' key={i} className=' cursor-pointer'>{item}</a></li>

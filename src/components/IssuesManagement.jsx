@@ -54,13 +54,13 @@ const IssuesManagement = ({ ticketsPromise, setProgress, inProgress, resolve, se
     return (
 
         <Container>
-            <div className='grid grid-cols-11 gap-4 mt-5 mb-10'>
-                <div className=" col-span-8">
+            <div className='flex  flex-col-reverse md:grid  p-1 md:grid-cols-11 gap-4 mt-5 mb-10'>
+                <div className=" md:col-span-8">
                     <h2 className='text-2xl font-semibold mb-4'>Customer Tickets</h2>
                     {
                         updateTickets.length ?
 
-                            <div className="grid grid-cols-2 gap-3">
+                            <div className="grid  grid-cols-1 md:grid-cols-2 gap-3">
                                 {
                                     updateTickets.map((ticket,) => <CustomerTicket
                                         ticket={ticket}
@@ -78,7 +78,7 @@ const IssuesManagement = ({ ticketsPromise, setProgress, inProgress, resolve, se
                     }
                 </div>
 
-                <div className="col-span-3 ">
+                <div className="md:col-span-3 ">
 
                     <h2 className='text-2xl font-semibold mb-4'>Task Status</h2>
                     {

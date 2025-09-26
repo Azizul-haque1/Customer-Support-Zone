@@ -7,7 +7,7 @@ const HeroBanner = ({ inProgress, resolve }) => {
     return (
         <div className='my-20'>
             <Container>
-                <div className=" flex gap-3 justify-between">
+                <div className=" flex flex-col md:flex-row md:p-0 p-4 gap-3 justify-between">
                     <div className="w-full relative">
                         <div className={`flex flex-col  items-center justify-center py-10 w-full text-white bg-linear-310 from-[#422AD5] to-[#9F62F2] rounded-md gap-4`}>
                             <h2 className='text-2xl'>In-Progress</h2>
