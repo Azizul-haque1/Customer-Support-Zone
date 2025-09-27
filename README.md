@@ -1,16 +1,28 @@
-# React + Vite
+What is JSX, and why is it used?
+answer:
+jsx is a syntax extension of react that allows you to write html-like code within javascript, making it easier to read and understand, and to write logic at the same time.
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
-Currently, two official plugins are available:
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+What is the difference between State and Props?
+answer:
+props are data passed from parent to child. That data can only be read and displayed in UI but cannot be modified.
+Stats are used for dynamic and changing data, which renders and provides updated data.
 
-## React Compiler
 
-The React Compiler is not enabled on this template. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
 
-## Expanding the ESLint configuration
+What is the useState hook, and how does it work?
+answer:
+useState is a React hook that is used to change the value of a variable within a component. Where there is a state variable and a function to change the value and an initial value is given.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+
+
+How can you share state between components in React?
+answer:
+If two or more components require the same data, the state is kept with their parent and the data is sent to the components through props.
+
+
+
+How is event handling done in React?
+answer:
+To handle events in React, you need to create an event handler function and call the event handler function by writing the event name.

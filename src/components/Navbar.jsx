@@ -4,9 +4,9 @@ import Container from './Container';
 const Navbar = () => {
     const navItems = ['Home', 'FAQ', 'Blog', 'Download', 'Contact']
 
+
     return (
         <div className="bg-white shadow-md py-4">
-
             <Container>
                 <nav className='flex  items-center flex-col md:flex-row justify-between'>
                     <h2 className='text-2xl font-bold mb-4 md:mb-0'>CS — Ticket System</h2>
