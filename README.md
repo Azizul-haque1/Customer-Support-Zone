@@ -1,86 +1,92 @@
 # Customer Support Zone
 
-A clean and responsive **React-based Customer Support Dashboard** designed to manage customer tickets, track task progress, and show real-time updates with toast notifications.
+A professionally designed, fully responsive **React-based Customer Support Dashboard** built to manage customer tickets, track task progress, and monitor real-time status updates. The application follows a Figma-inspired UI and integrates **React-Toastify** for modern, non-intrusive notifications.
 
-Live Demo: [https://customer-support-zone-apps.netlify.app/](https://customer-support-zone-apps.netlify.app/)
-
----
-
-## 📌 Overview
-
-The **Customer Support Zone** provides a streamlined interface to:
-
-* View and manage customer tickets
-* Move tickets into the **In Progress** section
-* Mark tasks as **Resolved**
-* Automatically update counts for In Progress and Resolved
-* Display non-intrusive toast notifications using **React-Toastify**
-
-This project replicates a professional helpdesk workflow using static JSON ticket data.
+**Live Application:** [https://customer-support-zone-apps.netlify.app/](https://customer-support-zone-apps.netlify.app/)
 
 ---
 
-## ✨ Features
+## 📌 Project Overview
 
-### 🔹 Navbar
+The **Customer Support Zone** simulates a functional helpdesk workflow, enabling users to:
 
-* Includes brand/logo and menu items
+* Browse customer support tickets
+* Assign tickets to the **In Progress** list
+* Mark tickets as **Resolved**
+* Track dynamic ticket counts
+* Experience a clean, responsive interface designed for usability and clarity
+
+This project uses static JSON data to replicate real customer ticket scenarios.
+
+---
+
+## ✨ Key Features
+
+### 🔷 Intuitive Navbar
+
+* Minimal, professional layout
+* Includes brand title/logo and navigation items
 * "New Ticket" button (UI only)
 
-### 🔹 Banner Section
+### 🔷 Modern Banner Section
 
-* Gradient background design inspired by Figma
-* Displays dynamic stats: **In Progress** and **Resolved** counts
+* Figma-based gradient background
+* Displays **In Progress** and **Resolved** ticket counts in real time
 
-### 🔹 Ticket List
+### 🔷 Ticket Management
 
-* Renders 10–15 tickets with key details:
+* Renders 10–15 preloaded tickets containing:
 
-  * id, title, description, customer, priority, status, createdAt
-* Cards displayed in a responsive two‑column layout
+  * `id`, `title`, `description`, `customer`, `priority`, `status`, `createdAt`
+* Two-column responsive layout for better readability
 
-### 🔹 Task Status Panel
+### 🔷 Task Status Panel
 
-* Clicking a ticket moves it to the **Task Status** section
-* Toast notification displayed
-* In Progress count updates automatically
+* Clicking a ticket moves it to **In Progress**
+* Displays a toast notification
+* Real-time counter updates
 
-### 🔹 Task Completion Flow
+### 🔷 Resolution Workflow
 
-When a task is marked **Complete**:
+When a ticket is marked **Complete**:
 
 * Removed from Task Status
-* Added to Resolved list
-* In Progress decreases
-* Resolved increases
-* Removed from the main ticket list
-* Toast notification shown
+* Added to the Resolved list
+* In Progress count decreases
+* Resolved count increases
+* Ticket removed from the main list
+* Confirmation shown via toast notification
 
-### 🔹 Footer
+### 🔷 Figma-Inspired Footer
 
-* Styled to match the Figma layout
+* Clean, minimal design consistent with the overall UI
 
-### 🔹 Fully Responsive
+### 🔷 Fully Responsive
 
-Optimized for mobile, tablet, and desktop.
+Optimized for:
 
-### 🔹 React-Toastify Integration
+* Mobile
+* Tablet
+* Desktop
 
-All alerts replaced with smooth, modern toast messages.
+### 🔷 React-Toastify Integration
+
+* All alerts replaced with elegant toast messages
+* Enhances user experience with smooth interactions
 
 ---
 
 ## 🛠️ Tech Stack
 
-* **React**
+* **React** (Functional components + Hooks)
 * **React-Toastify**
-* **CSS / Tailwind / Custom Styling**
-* **JSON data** for tickets
+* **CSS / Tailwind / Custom Styles**
+* **JSON-based data**
 * **Netlify** for deployment
 
 ---
 
-## 📂 Project Structure
+## 📁 Project Structure
 
 ```
 src/
@@ -93,15 +99,19 @@ src/
 
 ---
 
-## ▶️ Running the Project Locally
+## ▶️ Running Locally
 
 ```bash
-git clone <repo-url>
+git clone <your-repo-url>
 cd customer-support-zone
 npm install
 npm start
 ```
 
-The app will be available at **[http://localhost:3000](http://localhost:3000)**.
+Application runs at **[http://localhost:3000](http://localhost:3000)**.
 
 ---
+
+## 📄 License
+
+This project is available for personal, educational, and developmental use.
