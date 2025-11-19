@@ -1,6 +1,6 @@
 # Customer Support Zone
 
-A professionally designed, fully responsive **React-based Customer Support Dashboard** built to manage customer tickets, track task progress, and monitor real-time status updates. The application follows a Figma-inspired UI and integrates **React-Toastify** for modern, non-intrusive notifications.
+A professionally designed, fully responsive **React-based Customer Support Dashboard** built to manage customer tickets, track task progress, and monitor real‑time status updates. The application follows a Figma-inspired UI and integrates **React-Toastify** for modern, non-intrusive notifications.
 
 **Live Application:** [https://customer-support-zone-apps.netlify.app/](https://customer-support-zone-apps.netlify.app/)
 
@@ -22,59 +22,13 @@ This project uses static JSON data to replicate real customer ticket scenarios.
 
 ## ✨ Key Features
 
-### 🔷 Intuitive Navbar
-
-* Minimal, professional layout
-* Includes brand title/logo and navigation items
-* "New Ticket" button (UI only)
-
-### 🔷 Modern Banner Section
-
-* Figma-based gradient background
-* Displays **In Progress** and **Resolved** ticket counts in real time
-
-### 🔷 Ticket Management
-
-* Renders 10–15 preloaded tickets containing:
-
-  * `id`, `title`, `description`, `customer`, `priority`, `status`, `createdAt`
-* Two-column responsive layout for better readability
-
-### 🔷 Task Status Panel
-
-* Clicking a ticket moves it to **In Progress**
-* Displays a toast notification
-* Real-time counter updates
-
-### 🔷 Resolution Workflow
-
-When a ticket is marked **Complete**:
-
-* Removed from Task Status
-* Added to the Resolved list
-* In Progress count decreases
-* Resolved count increases
-* Ticket removed from the main list
-* Confirmation shown via toast notification
-
-### 🔷 Figma-Inspired Footer
-
-* Clean, minimal design consistent with the overall UI
-
-### 🔷 Fully Responsive
-
-Optimized for:
-
-* Mobile
-* Tablet
-* Desktop
-
-### 🔷 React-Toastify Integration
-
-* All alerts replaced with elegant toast messages
-* Enhances user experience with smooth interactions
-
----
+* **Navbar:** Clean layout with brand title and menu.
+* **Banner:** Gradient design showing live In Progress & Resolved counts.
+* **Ticket List:** Displays all ticket details in a responsive grid.
+* **Task Status:** Move tickets to In Progress with toast notifications.
+* **Completion Flow:** Mark tasks complete → updates counters & lists.
+* **Footer:** Simple, professional, Figma-inspired.
+* **Responsive:** Works smoothly on all screen sizes.
 
 ## 🛠️ Tech Stack
 
